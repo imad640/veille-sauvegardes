@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:30:22.621685+00:00",
+ "updated": "2026-12-04T05:41:58.944035+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -32,11 +32,11 @@
  ],
  "items": [
   {
-   "title": "Sauvegarde Windows : l’option réseau local abandonnée au profit de OneDrive",
-   "link": "https://www.silicon.fr/workspace-1376/sauvegarde-windows-onedrive-230341",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
    "summary": "",
-   "date": "2026-11-13T17:21:23+00:00",
-   "source": "Silicon.fr",
+   "date": "2026-12-04T09:49:14+05:30",
+   "source": "The Hacker News",
    "category": "Sauvegardes"
   }
  ]
