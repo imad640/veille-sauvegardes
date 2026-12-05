@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:41:58.944035+00:00",
+ "updated": "2026-12-05T13:58:31.646918+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -32,11 +32,43 @@
  ],
  "items": [
   {
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "summary": "",
+   "date": "2026-12-05T16:34:59+05:30",
+   "source": "The Hacker News",
+   "category": "Sauvegardes"
+  },
+  {
    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
    "summary": "",
    "date": "2026-12-04T09:49:14+05:30",
    "source": "The Hacker News",
+   "category": "Sauvegardes"
+  },
+  {
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "summary": "",
+   "date": "2026-12-04T05:50:25-05:00",
+   "source": "BleepingComputer",
+   "category": "Sauvegardes"
+  },
+  {
+   "title": "Le stockage objet évolue au service de l’IA",
+   "link": "https://www.lemagit.fr/tribune/Le-stockage-objet-evolue-au-service-de-lIA",
+   "summary": "",
+   "date": "2026-12-04T05:30:00+00:00",
+   "source": "LeMagIT",
+   "category": "Sauvegardes"
+  },
+  {
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "summary": "",
+   "date": "2026-12-04T02:37:14-05:00",
+   "source": "BleepingComputer",
    "category": "Sauvegardes"
   }
  ]
