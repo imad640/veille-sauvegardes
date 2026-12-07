@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:09:06.512861+00:00",
+ "updated": "2026-12-07T16:36:53.168684+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -48,27 +48,11 @@
    "category": "Sauvegardes"
   },
   {
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "summary": "",
-   "date": "2026-12-04T05:50:25-05:00",
-   "source": "BleepingComputer",
-   "category": "Sauvegardes"
-  },
-  {
    "title": "Le stockage objet évolue au service de l’IA",
    "link": "https://www.lemagit.fr/tribune/Le-stockage-objet-evolue-au-service-de-lIA",
    "summary": "",
    "date": "2026-12-04T05:30:00+00:00",
    "source": "LeMagIT",
-   "category": "Sauvegardes"
-  },
-  {
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "summary": "",
-   "date": "2026-12-04T02:37:14-05:00",
-   "source": "BleepingComputer",
    "category": "Sauvegardes"
   }
  ]
