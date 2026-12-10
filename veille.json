@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:40:15.403761+00:00",
+ "updated": "2026-12-10T20:32:24.789030+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -44,14 +44,6 @@
    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
    "summary": "",
    "date": "2026-12-05T16:34:59+05:30",
-   "source": "The Hacker News",
-   "category": "Sauvegardes"
-  },
-  {
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "summary": "",
-   "date": "2026-12-04T09:49:14+05:30",
    "source": "The Hacker News",
    "category": "Sauvegardes"
   }
