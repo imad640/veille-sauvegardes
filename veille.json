@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:42:07.970670+00:00",
+ "updated": "2026-12-14T21:56:34.580162+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -31,6 +31,30 @@
   }
  ],
  "items": [
+  {
+   "title": "DORA : BNP Paribas fait de la sauvegarde un pilier de sa résilience",
+   "link": "https://www.silicon.fr/data-ia-1372/dora-bnp-paribas-fait-de-la-sauvegarde-un-pilier-de-sa-resilience-231124",
+   "summary": "",
+   "date": "2026-12-14T13:56:15+00:00",
+   "source": "Silicon.fr",
+   "category": "Sauvegardes"
+  },
+  {
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "summary": "",
+   "date": "2026-12-14T10:01:11-05:00",
+   "source": "BleepingComputer",
+   "category": "Sauvegardes"
+  },
+  {
+   "title": "Stockage de sauvegardes : Cubixion, un nouveau Wasabi européen",
+   "link": "https://www.lemagit.fr/actualites/366655883/Stockage-de-sauvegardes-Cubixion-un-nouveau-Wasabi-europeen",
+   "summary": "",
+   "date": "2026-12-14T08:53:00+00:00",
+   "source": "LeMagIT",
+   "category": "Sauvegardes"
+  },
   {
    "title": "Acronis joue la carte des régions",
    "link": "https://www.lemagit.fr/actualites/366655728/Acronis-jour-la-carte-des-regions",
