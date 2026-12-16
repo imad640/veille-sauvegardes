@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:54:02.690013+00:00",
+ "updated": "2026-12-16T15:45:38.565858+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -45,14 +45,6 @@
    "summary": "",
    "date": "2026-12-14T13:56:15+00:00",
    "source": "Silicon.fr",
-   "category": "Sauvegardes"
-  },
-  {
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "summary": "",
-   "date": "2026-12-14T10:01:11-05:00",
-   "source": "BleepingComputer",
    "category": "Sauvegardes"
   },
   {
