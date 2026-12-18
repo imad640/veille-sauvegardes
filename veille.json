@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:25:26.110079+00:00",
+ "updated": "2026-12-18T10:55:14.445071+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -32,6 +32,22 @@
  ],
  "items": [
   {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "summary": "",
+   "date": "2026-12-18T11:30:54+05:30",
+   "source": "The Hacker News",
+   "category": "Sauvegardes"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "summary": "",
+   "date": "2026-12-17T14:24:00-05:00",
+   "source": "BleepingComputer",
+   "category": "Sauvegardes"
+  },
+  {
    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
    "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
    "summary": "",
@@ -45,22 +61,6 @@
    "summary": "",
    "date": "2026-12-14T13:56:15+00:00",
    "source": "Silicon.fr",
-   "category": "Sauvegardes"
-  },
-  {
-   "title": "Stockage de sauvegardes : Cubixion, un nouveau Wasabi européen",
-   "link": "https://www.lemagit.fr/actualites/366655883/Stockage-de-sauvegardes-Cubixion-un-nouveau-Wasabi-europeen",
-   "summary": "",
-   "date": "2026-12-14T08:53:00+00:00",
-   "source": "LeMagIT",
-   "category": "Sauvegardes"
-  },
-  {
-   "title": "Acronis joue la carte des régions",
-   "link": "https://www.lemagit.fr/actualites/366655728/Acronis-jour-la-carte-des-regions",
-   "summary": "",
-   "date": "2026-12-11T10:34:00+00:00",
-   "source": "LeMagIT",
    "category": "Sauvegardes"
   }
  ]
