@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:55:14.445071+00:00",
+ "updated": "2026-12-19T10:26:43.571022+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -31,6 +31,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "summary": "",
+   "date": "2026-12-19T12:19:06+05:30",
+   "source": "The Hacker News",
+   "category": "Sauvegardes"
+  },
   {
    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
