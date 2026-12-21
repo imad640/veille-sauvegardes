@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:33:36.743546+00:00",
+ "updated": "2026-12-21T12:33:05.238385+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -44,22 +44,6 @@
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
    "summary": "",
    "date": "2026-12-18T11:30:54+05:30",
-   "source": "The Hacker News",
-   "category": "Sauvegardes"
-  },
-  {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "summary": "",
-   "date": "2026-12-17T14:24:00-05:00",
-   "source": "BleepingComputer",
-   "category": "Sauvegardes"
-  },
-  {
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "summary": "",
-   "date": "2026-12-15T14:57:30+05:30",
    "source": "The Hacker News",
    "category": "Sauvegardes"
   },
