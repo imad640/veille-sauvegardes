@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:58:25.585106+00:00",
+ "updated": "2026-12-24T12:05:04.919148+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -31,14 +31,6 @@
   }
  ],
  "items": [
-  {
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "summary": "",
-   "date": "2026-12-22T05:05:05-05:00",
-   "source": "BleepingComputer",
-   "category": "Sauvegardes"
-  },
   {
    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
