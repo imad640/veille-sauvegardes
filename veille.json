@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:54:38.578246+00:00",
+ "updated": "2026-12-26T11:24:48.643750+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -31,14 +31,6 @@
   }
  ],
  "items": [
-  {
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "summary": "",
-   "date": "2026-12-19T12:19:06+05:30",
-   "source": "The Hacker News",
-   "category": "Sauvegardes"
-  },
   {
    "title": "DORA : BNP Paribas fait de la sauvegarde un pilier de sa résilience",
    "link": "https://www.silicon.fr/data-ia-1372/dora-bnp-paribas-fait-de-la-sauvegarde-un-pilier-de-sa-resilience-231124",
