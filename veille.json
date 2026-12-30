@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:16:02.607869+00:00",
+ "updated": "2026-12-30T12:30:50.332340+00:00",
  "sources": [
   {
    "name": "CERT-FR",
@@ -31,6 +31,14 @@
   }
  ],
  "items": [
+  {
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "summary": "",
+   "date": "2026-12-30T08:08:42+05:30",
+   "source": "The Hacker News",
+   "category": "Sauvegardes"
+  },
   {
    "title": "DORA : BNP Paribas fait de la sauvegarde un pilier de sa résilience",
    "link": "https://www.silicon.fr/data-ia-1372/dora-bnp-paribas-fait-de-la-sauvegarde-un-pilier-de-sa-resilience-231124",
